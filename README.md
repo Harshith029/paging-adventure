@@ -66,7 +66,6 @@ npm start
 
 Open: `http://localhost:3000`
 
----
 
 ## Scripts
 
@@ -82,9 +81,8 @@ Open: `http://localhost:3000`
 "homepage": "https://<your-username>.github.io/paging-adventure"
 ```
 
----
 
-## ⚙️ Configuration & Optional Features
+## Configuration & Optional Features
 
 ### Gemini (Online Kernel-Bot)
 
@@ -103,7 +101,6 @@ The app only uses the key when you explicitly enable **Online Mode** in Kernel-B
 
 Leaderboard data is stored in `localStorage`. Use **Export** to download JSON, or **Import** to restore.
 
----
 
 ## Project Structure
 
@@ -122,7 +119,6 @@ tailwind.config.js
 README.md
 ```
 
----
 
 ## Accessibility & Responsiveness
 
@@ -130,7 +126,6 @@ README.md
 * Contrast-checked colors, ARIA labels on interactive controls.
 * Fully responsive layout with mobile-first behavior.
 
----
 
 ## How the Game Teaches
 
@@ -138,7 +133,6 @@ README.md
 * **Interactive translation:** In Boss level, you perform each index lookup in multilevel paging; correct steps unlock boss HP.
 * **Scoring:** Encourages repeated play and mastery.
 
----
 
 ## Development Notes & Tips
 
@@ -147,7 +141,6 @@ README.md
 * **Assets:** Use inline SVG sprites for characters to keep the bundle small.
 * **Sound:** Add optional audio assets; include a master toggle for accessibility.
 
----
 
 ## Deployment (GitHub Pages)
 
@@ -176,7 +169,6 @@ npm install --save-dev gh-pages
 npm run deploy
 ```
 
----
 
 
 
@@ -186,4 +178,3 @@ npm run deploy
 * **Tailwind styles not applied:** Ensure `postcss` & `tailwindcss` are installed and `index.css` imports `@tailwind` directives.
 * **Gemini API errors:** Confirm `REACT_APP_GEMINI_API_KEY` is valid and CORS/server proxy is configured if required.
 
----
