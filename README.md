@@ -1,86 +1,194 @@
-🎮 Paging Adventure
+# Paging Adventure — README
 
-Master Operating System Memory Management!
+**Paging Adventure**
+*Master Operating System Memory Management — gamified, interactive, and fun.* 🎮🧠
 
-🔴 PLAY LIVE DEMO
+---
 
-Paging Adventure is a gamified, interactive simulator designed to teach Computer Science students about Operating System Paging, Page Replacement Algorithms (FIFO & LRU), and Multilevel Address Translation.
+## 🛠️ Tech Stack
 
-✨ Features
+* **Frontend:** React.js (Hooks, Functional Components)
+* **Styling:** Tailwind CSS (Animations, Responsive Design)
+* **Icons:** Lucide React
+* **Effects:** Canvas Confetti
+* **Build Tool:** Create React App / Webpack
 
-🕹️ Game Modes
+---
 
-Tutorial Mode: Meet the crew (OS, CPU, Disk) and learn the basics of frames and pages.
+## 🎮 What is Paging Adventure?
 
-Arcade Mode: A fast-paced simulation where you handle CPU requests.
+Paging Adventure is a gamified, interactive simulator designed to teach CS students how paging, page replacement algorithms (FIFO & LRU), and multilevel address translation work — *by playing*. The site blends visual simulators, puzzles, and a boss-level translation challenge to make core OS concepts stick.
 
-Visualize RAM Frames filling up.
+---
 
-Watch Page Faults vs Cache Hits happen in real-time.
+## ✨ Features
 
-Switch between FIFO (First-In, First-Out) and LRU (Least Recently Used) algorithms on the fly.
+* **Game Modes**
 
-Kernel Log: Get plain-English explanations of why a page was evicted.
+  * **Tutorial Mode:** Meet the crew (OS, CPU, Disk, Caching) and learn frames & pages.
+  * **Arcade Mode:** Fast-paced simulation — feed CPU requests, avoid page faults, chain combos for high score.
+  * **Puzzle Mode:** Predict page evictions and reason about replacement algorithms.
+  * **Boss Battle:** Defeat the *Fragmentation Monster* by manually translating Hex virtual addresses into physical addresses using a `10-10-12` multilevel paging architecture.
+* **Algorithms:** Switch live between **FIFO** and **LRU**.
+* **Visuals:** RAM frame visualizer, timeline of hits vs faults, kernel log with plain-English explanations.
+* **Kernel-Bot v9.1 (AI Assistant):**
 
-Boss Battle: Defeat the "Fragmentation Monster" by manually translating Hex Virtual Addresses into Physical Addresses using a 10-10-12 Multilevel Paging architecture.
+  * **Offline Mode:** Local dictionary for terms like *Thrashing*, *TLB*, *Semaphores*.
+  * **Online Mode (optional):** Connect to Google Gemini for deep explanations (requires API key).
+* **Leaderboard:** Local high-scores persisted in `localStorage`, exportable to JSON.
+* **Aesthetic:** Cyberpunk styling — CRT scanlines, glitch text, animated cyber-grid.
+* **Accessibility:** Keyboard controls for stepping, semantic markup, responsive layout.
+* **Extras:** Export game snapshots & traces, confetti on achievements.
 
-🤖 Kernel-Bot v9.1 (AI Assistant)
+---
 
-A built-in ChatBot that answers your OS questions instantly.
+## 🔴 Live Demo
 
-Offline Mode: Uses a local dictionary for instant definitions of terms like "Thrashing", "TLB", and "Semaphores".
+https://harshith029.github.io/paging-adventure/
 
-Online Mode: Connects to Google Gemini (if API key provided) for deep explanations.
+---
 
-🏆 Leaderboard
+## 🚀 Quickstart — Run Locally
 
-Track your high scores locally.
+1. **Clone the repository**
 
-Export your leaderboard data to JSON.
-
-🎨 Cyberpunk Aesthetic
-
-Retro CRT scanline effects.
-
-Glitch text animations.
-
-Moving cyber-grid background.
-
-🚀 How to Run Locally
-
-If you want to modify the code or run it on your own machine:
-
-Clone the repository:
-
-git clone [https://github.com/Harshith029/paging-adventure.git](https://github.com/Harshith029/paging-adventure.git)
+```bash
+git clone https://github.com/Harshith029/paging-adventure.git
 cd paging-adventure
+```
 
+2. **Install dependencies**
 
-Install Dependencies:
-
+```bash
 npm install
+```
 
+3. **Start the dev server**
 
-Start the Development Server:
-
+```bash
 npm start
+```
 
+Open: `http://localhost:3000`
 
-The app will open at http://localhost:3000.
+---
 
-🌍 Deployment
+## 🧪 Scripts
 
-This project is configured for GitHub Pages.
+* `npm start` — Start dev server (CRA dev mode)
+* `npm run build` — Create production build
+* `npm test` — Run unit tests (Jest + React Testing Library)
+* `npm run lint` — Run ESLint checks
+* `npm run deploy` — Deploy to GitHub Pages (if configured)
 
-To update the live site after making changes:
+> If you plan to use `npm run deploy`, we recommend `gh-pages` package and a `homepage` field in `package.json`. Example:
 
-Commit your changes:
+```json
+"homepage": "https://<your-username>.github.io/paging-adventure"
+```
 
-git add .
-git commit -m "Updated game features"
-git push origin main
+---
 
+## ⚙️ Configuration & Optional Features
 
-Deploy to GitHub Pages:
+### Gemini (Online Kernel-Bot)
 
+To enable online explanations via Google Gemini:
+
+1. Create a `.env.local` in project root.
+2. Add your API key:
+
+```
+REACT_APP_GEMINI_API_KEY=your_gemini_api_key_here
+```
+
+The app only uses the key when you explicitly enable **Online Mode** in Kernel-Bot settings.
+
+### Leaderboard Export
+
+Leaderboard data is stored in `localStorage`. Use **Export** to download JSON, or **Import** to restore.
+
+---
+
+## 🧭 Project Structure
+
+```
+/public
+/src
+  /assets
+  /components
+  /pages
+  /shared
+  /utils
+  index.jsx
+  App.jsx
+package.json
+tailwind.config.js
+README.md
+```
+
+---
+
+## ✅ Accessibility & Responsiveness
+
+* Keyboard shortcuts for stepping through traces, pausing, and opening explanation pane.
+* Contrast-checked colors, ARIA labels on interactive controls.
+* Fully responsive layout with mobile-first behavior.
+
+---
+
+## 🧩 How the Game Teaches
+
+* **Immediate feedback:** A Kernel Log explains why each eviction or page fault happened in simple English.
+* **Interactive translation:** In Boss level, you perform each index lookup in multilevel paging; correct steps unlock boss HP.
+* **Scoring:** Encourages repeated play and mastery.
+
+---
+
+## 🛠️ Development Notes & Tips
+
+* **LRU implementation:** For strict LRU use a linked list / usage history to track exact recency; simplified "move-to-end" works well for demonstration.
+* **Performance:** Memoize translation routines and heavy simulators to avoid re-render storms.
+* **Assets:** Use inline SVG sprites for characters to keep the bundle small.
+* **Sound:** Add optional audio assets; include a master toggle for accessibility.
+
+---
+
+## 📦 Deployment (GitHub Pages)
+
+1. Add `homepage` in `package.json`:
+
+```json
+"homepage": "https://<your-username>.github.io/paging-adventure"
+```
+
+2. Install `gh-pages`:
+
+```bash
+npm install --save-dev gh-pages
+```
+
+3. Add deploy scripts to `package.json`:
+
+```json
+"predeploy": "npm run build",
+"deploy": "gh-pages -d build"
+```
+
+4. Deploy:
+
+```bash
 npm run deploy
+```
+
+---
+
+
+
+## ❓ Troubleshooting
+
+* **Dev server fails on start:** Delete `node_modules` and `package-lock.json`, run `npm install` again.
+* **Tailwind styles not applied:** Ensure `postcss` & `tailwindcss` are installed and `index.css` imports `@tailwind` directives.
+* **Gemini API errors:** Confirm `REACT_APP_GEMINI_API_KEY` is valid and CORS/server proxy is configured if required.
+
+---
