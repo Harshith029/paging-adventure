@@ -1,11 +1,10 @@
 # Paging Adventure — README
 
 **Paging Adventure**
-*Master Operating System Memory Management — gamified, interactive, and fun.* 🎮🧠
+*Master Operating System Memory Management — gamified, interactive, and fun.* 
 
----
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Frontend:** React.js (Hooks, Functional Components)
 * **Styling:** Tailwind CSS (Animations, Responsive Design)
@@ -13,15 +12,13 @@
 * **Effects:** Canvas Confetti
 * **Build Tool:** Create React App / Webpack
 
----
 
-## 🎮 What is Paging Adventure?
+##  What is Paging Adventure?
 
 Paging Adventure is a gamified, interactive simulator designed to teach CS students how paging, page replacement algorithms (FIFO & LRU), and multilevel address translation work — *by playing*. The site blends visual simulators, puzzles, and a boss-level translation challenge to make core OS concepts stick.
 
----
 
-## ✨ Features
+## Features
 
 * **Game Modes**
 
@@ -40,15 +37,13 @@ Paging Adventure is a gamified, interactive simulator designed to teach CS stude
 * **Accessibility:** Keyboard controls for stepping, semantic markup, responsive layout.
 * **Extras:** Export game snapshots & traces, confetti on achievements.
 
----
 
-## 🔴 Live Demo
+## Live Demo
 
 https://harshith029.github.io/paging-adventure/
 
----
 
-## 🚀 Quickstart — Run Locally
+## Quickstart — Run Locally
 
 1. **Clone the repository**
 
@@ -73,7 +68,7 @@ Open: `http://localhost:3000`
 
 ---
 
-## 🧪 Scripts
+## Scripts
 
 * `npm start` — Start dev server (CRA dev mode)
 * `npm run build` — Create production build
@@ -110,7 +105,7 @@ Leaderboard data is stored in `localStorage`. Use **Export** to download JSON, o
 
 ---
 
-## 🧭 Project Structure
+## Project Structure
 
 ```
 /public
@@ -129,7 +124,7 @@ README.md
 
 ---
 
-## ✅ Accessibility & Responsiveness
+## Accessibility & Responsiveness
 
 * Keyboard shortcuts for stepping through traces, pausing, and opening explanation pane.
 * Contrast-checked colors, ARIA labels on interactive controls.
@@ -137,7 +132,7 @@ README.md
 
 ---
 
-## 🧩 How the Game Teaches
+## How the Game Teaches
 
 * **Immediate feedback:** A Kernel Log explains why each eviction or page fault happened in simple English.
 * **Interactive translation:** In Boss level, you perform each index lookup in multilevel paging; correct steps unlock boss HP.
@@ -145,7 +140,7 @@ README.md
 
 ---
 
-## 🛠️ Development Notes & Tips
+## Development Notes & Tips
 
 * **LRU implementation:** For strict LRU use a linked list / usage history to track exact recency; simplified "move-to-end" works well for demonstration.
 * **Performance:** Memoize translation routines and heavy simulators to avoid re-render storms.
@@ -154,7 +149,7 @@ README.md
 
 ---
 
-## 📦 Deployment (GitHub Pages)
+## Deployment (GitHub Pages)
 
 1. Add `homepage` in `package.json`:
 
@@ -185,7 +180,7 @@ npm run deploy
 
 
 
-## ❓ Troubleshooting
+## Troubleshooting
 
 * **Dev server fails on start:** Delete `node_modules` and `package-lock.json`, run `npm install` again.
 * **Tailwind styles not applied:** Ensure `postcss` & `tailwindcss` are installed and `index.css` imports `@tailwind` directives.
