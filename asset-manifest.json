@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/paging-adventure/static/css/main.014f7efe.css",
+    "main.js": "/paging-adventure/static/js/main.068d1658.js",
+    "index.html": "/paging-adventure/index.html",
+    "main.014f7efe.css.map": "/paging-adventure/static/css/main.014f7efe.css.map",
+    "main.068d1658.js.map": "/paging-adventure/static/js/main.068d1658.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.014f7efe.css",
+    "static/js/main.068d1658.js"
+  ]
+}
