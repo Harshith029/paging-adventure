@@ -1,4 +1,4 @@
-# Paging Adventure — README
+# Paging Adventure
 
 **Paging Adventure**
 *Master Operating System Memory Management — gamified, interactive, and fun.* 
