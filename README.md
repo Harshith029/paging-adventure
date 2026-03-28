@@ -42,6 +42,7 @@ Paging Adventure is a gamified, interactive simulator designed to teach CS stude
 
 https://harshith029.github.io/paging-adventure/
 
+## Frontend was Vibe coded
 
 ## Quickstart — Run Locally
 
