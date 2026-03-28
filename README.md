@@ -38,11 +38,11 @@ Paging Adventure is a gamified, interactive simulator designed to teach CS stude
 * **Extras:** Export game snapshots & traces, confetti on achievements.
 
 
-## Live Demo
+## Live Demo (Frontend was Vibe Coded)
 
 https://harshith029.github.io/paging-adventure/
 
-## Frontend was Vibe coded
+
 
 ## Quickstart — Run Locally
 
